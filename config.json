@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "shutoff_minutes": 5,
+  "ladder": ["hybrid-sleep", "hibernate", "poweroff"],
+  "poll_seconds": 15,
+  "dry_run": false
+}

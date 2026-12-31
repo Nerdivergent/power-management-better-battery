@@ -1,0 +1,13 @@
+[Unit]
+Description=UPS power-policy enforcement daemon (HybridSleep -> Hibernate -> PowerOff ladder)
+After=network.target dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 "__BASE__/ups-shutdown.py"
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

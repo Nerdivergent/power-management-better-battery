@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cinnamon patch backup (don't commit backups)
+*.bak-upsshutdown
+
+# Runtime config (per-machine, not in repo)
+# ~/.config/ups-shutdown/ lives in the user's home, not the repo
+
+# Logs
+*.log
