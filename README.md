@@ -6,6 +6,8 @@
 > configuration controls baked into the desktop's native Power Management
 > settings.
 
+![Cinnamon Power Management with UPS gradient bar and shutdown policy controls](docs/screenshots/cinnamon-power-management-ups.png)
+
 ---
 
 ## What it does
