@@ -40,7 +40,7 @@ Each rung falls through to the next on failure. HybridSleep preserves your
 session state in RAM **and** on disk. Hibernate preserves it on disk only.
 PowerOff loses RAM state.
 
-> *"Even if the system stops at 2 min remaining or loses all power, then my
+> *"Even if the battery system stops at 2 min (if power is restored) remaining or loses all power, then my
 > state will be safe."* — the whole point.
 
 ---
